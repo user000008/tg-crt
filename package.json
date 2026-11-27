@@ -1,0 +1,11 @@
+{
+  "name": "tg-crt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node preview.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}
